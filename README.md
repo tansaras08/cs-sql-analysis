@@ -63,15 +63,15 @@ Queries running in DB Browser for SQLite, each with its question and finding wri
 
 **Which support tickets are open and critical?**
 
-![Open critical tickets](images/04_open_critical_tickets.png)
+![Open critical tickets](images/03_open_critical_tickets.png)
 
 **How many unhappy customers are there in each segment?**
 
-![Unhappy customers by segment](images/08_unhappy_by_segment.png)
+![Unhappy customers by segment](images/07_unhappy_by_segment.png)
 
 **How many tickets are there in each category?**
 
-![Tickets by category](images/06_tickets_by_category.png)
+![Tickets by category](images/05_tickets_by_category.png)
 
 More screenshots are in the [images](images) folder.
 
